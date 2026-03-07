@@ -44,7 +44,7 @@ export function ChatSidebar({ embedded = false }: { embedded?: boolean }) {
     if (!trimmed || isLoading) return
 
     const userMessage: ChatMessage = {
-      id: `${Date.now()}-user`,
+      id: `${Date.now()}-${Math.random().toString(36).slice(2, 9)}-user`,
       role: "user",
       content: trimmed,
       timestamp: new Date().toISOString(),
@@ -94,7 +94,7 @@ export function ChatSidebar({ embedded = false }: { embedded?: boolean }) {
           accumulated += chunk
           // Update assistant message progressively
           const tempMessage: ChatMessage = {
-            id: `${Date.now()}-assistant-stream`,
+            id: `${Date.now()}-${Math.random().toString(36).slice(2, 9)}-assistant-stream`,
             role: "assistant",
             content: accumulated,
             timestamp: new Date().toISOString(),

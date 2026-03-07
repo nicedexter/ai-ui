@@ -17,7 +17,7 @@ export function InlineEditor({ widget }: { widget: Widget }) {
     const trimmed = input.trim()
     if (!trimmed || loading) return
     const userMessage: ChatMessage = {
-      id: `${Date.now()}-user`,
+      id: `${Date.now()}-${Math.random().toString(36).slice(2, 9)}-user`,
       role: "user",
       content: trimmed,
       timestamp: new Date().toISOString(),
@@ -38,7 +38,7 @@ export function InlineEditor({ widget }: { widget: Widget }) {
       if (!res.ok) throw new Error(`Request failed ${res.status}`)
       const data = (await res.json()) as Partial<ChatMessage>
       const assistantMessage: ChatMessage = {
-        id: `${Date.now()}-assistant`,
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 9)}-assistant`,
         role: data.role ?? "assistant",
         content: data.content ?? "",
         timestamp: new Date().toISOString(),
