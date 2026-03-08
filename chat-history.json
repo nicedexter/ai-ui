@@ -1,0 +1,166 @@
+{
+  "messages": [
+    {
+      "id": "1772973576954-user-lib",
+      "role": "user",
+      "content": "Show me the widget library",
+      "timestamp": "2026-03-08T12:39:36.954Z"
+    },
+    {
+      "id": "1772973576963-lib-empty",
+      "role": "assistant",
+      "content": "No widget templates found in the library. Ask me to create a custom one!",
+      "timestamp": "2026-03-08T12:39:36.963Z"
+    },
+    {
+      "id": "1772983435896-user-lib",
+      "role": "user",
+      "content": "Show me the widget library",
+      "timestamp": "2026-03-08T15:23:55.896Z"
+    },
+    {
+      "id": "1772983435917-lib-empty",
+      "role": "assistant",
+      "content": "No widget templates found in the library. Ask me to create a custom one!",
+      "timestamp": "2026-03-08T15:23:55.917Z"
+    },
+    {
+      "id": "1772983438868-g504wt6-user",
+      "role": "user",
+      "content": "Widget météo courante",
+      "timestamp": "2026-03-08T15:23:58.868Z"
+    },
+    {
+      "id": "1772983468911-k6rm7fe-error",
+      "role": "system",
+      "content": "There was an error contacting the agent. Please try again.",
+      "timestamp": "2026-03-08T15:24:28.911Z"
+    },
+    {
+      "id": "1772983528404-user-lib",
+      "role": "user",
+      "content": "Show me the widget library",
+      "timestamp": "2026-03-08T15:25:28.404Z"
+    },
+    {
+      "id": "1772983528420-lib-empty",
+      "role": "assistant",
+      "content": "No widget templates found in the library. Ask me to create a custom one!",
+      "timestamp": "2026-03-08T15:25:28.420Z"
+    },
+    {
+      "id": "1772983532503-ntmklio-user",
+      "role": "user",
+      "content": "Widget météo courante",
+      "timestamp": "2026-03-08T15:25:32.503Z"
+    },
+    {
+      "id": "1772983562513-yyn2b8e-error",
+      "role": "system",
+      "content": "There was an error contacting the agent. Please try again.",
+      "timestamp": "2026-03-08T15:26:02.513Z"
+    },
+    {
+      "id": "1772983679849-p4knkgv-user",
+      "role": "user",
+      "content": "Widget météo courante",
+      "timestamp": "2026-03-08T15:27:59.849Z"
+    },
+    {
+      "id": "1772983681124-4ek8djw-error",
+      "role": "system",
+      "content": "There was an error contacting the agent. Please try again.",
+      "timestamp": "2026-03-08T15:28:01.124Z"
+    },
+    {
+      "id": "1772983835098-51srp6i-user",
+      "role": "user",
+      "content": "Widget météo courante",
+      "timestamp": "2026-03-08T15:30:35.098Z"
+    },
+    {
+      "id": "1772983835833-y4grwb6-error",
+      "role": "system",
+      "content": "There was an error contacting the agent. Please try again.",
+      "timestamp": "2026-03-08T15:30:35.833Z"
+    },
+    {
+      "id": "1772983861331-vyg1s6x-user",
+      "role": "user",
+      "content": "Widget météo courante",
+      "timestamp": "2026-03-08T15:31:01.331Z"
+    },
+    {
+      "id": "1772983865413-sqll5rg-assistant",
+      "role": "assistant",
+      "content": "Il semble qu'il n'y ait pas de widgets de météo prédéfinis dans la bibliothèque. Souhaitez-vous que je crée un widget météo simple affichant la température actuelle et la condition météorologique, ou avez-vous une autre idée en tête ?",
+      "timestamp": "2026-03-08T15:31:05.413Z"
+    },
+    {
+      "id": "1772983875510-cc99h46-user",
+      "role": "user",
+      "content": "oui stp",
+      "timestamp": "2026-03-08T15:31:15.510Z"
+    },
+    {
+      "id": "1772983878793-n6myu4a-assistant",
+      "role": "assistant",
+      "content": "It seems there was an issue retrieving the available widget list. Would you like to specify the type of widget you're interested in or describe what you would like to see on the dashboard? I'm here to help design the perfect layout for your needs!",
+      "timestamp": "2026-03-08T15:31:18.793Z"
+    },
+    {
+      "id": "1772983895040-wkxgq6u-user",
+      "role": "user",
+      "content": "crée un widget météo simple affichant la température actuelle et la condition météorologique,",
+      "timestamp": "2026-03-08T15:31:35.040Z"
+    },
+    {
+      "id": "1772983900431-7fx0v4a-assistant",
+      "role": "assistant",
+      "content": "Je vais maintenant créer le widget météo simple avec la température et la condition. Voici la proposition :",
+      "timestamp": "2026-03-08T15:31:40.431Z"
+    },
+    {
+      "id": "1772983949579-user-obs",
+      "role": "user",
+      "content": "Set up an AI Data Observatory",
+      "timestamp": "2026-03-08T15:32:29.579Z"
+    },
+    {
+      "id": "1772983949579-obs-scanning",
+      "role": "assistant",
+      "content": "Scanning your data directory and analyzing contents... This may take a moment.",
+      "timestamp": "2026-03-08T15:32:29.579Z"
+    },
+    {
+      "id": "1772983951354-obs-error",
+      "role": "system",
+      "content": "Observatory error: Observatory request failed: 500. Please try again.",
+      "timestamp": "2026-03-08T15:32:31.354Z"
+    },
+    {
+      "id": "1772983955152-user-onboard",
+      "role": "user",
+      "content": "I'm new here",
+      "timestamp": "2026-03-08T15:32:35.152Z"
+    },
+    {
+      "id": "1772983955174-onboard-done",
+      "role": "assistant",
+      "content": "Created your **Onboarding** page with **5 widgets**. Take a look around!",
+      "timestamp": "2026-03-08T15:32:35.174Z"
+    },
+    {
+      "id": "1772983963787-b70tmob-user",
+      "role": "user",
+      "content": "Widget météo courante",
+      "timestamp": "2026-03-08T15:32:43.787Z"
+    },
+    {
+      "id": "1772983967304-gc6ju7k-assistant",
+      "role": "assistant",
+      "content": "Il semble y avoir un problème pour accéder à la liste des widgets disponibles. Je vais proposer un widget météo courant en utilisant un format standard, en me basant sur une présentation typique pour ce genre d'information.",
+      "timestamp": "2026-03-08T15:32:47.304Z"
+    }
+  ]
+}

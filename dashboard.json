@@ -1,0 +1,583 @@
+{
+  "tabs": [
+    {
+      "id": "1772969815320-z77p2wv",
+      "name": "Dashboard",
+      "order": 0,
+      "widgets": [
+        {
+          "id": "widget-1772969951876-jdn2z",
+          "type": "metrics",
+          "config": {
+            "prompt": "Workspace overview",
+            "chatKitWidget": {
+              "type": "Card",
+              "children": [
+                {
+                  "type": "Row",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "Icon",
+                      "name": "chart"
+                    },
+                    {
+                      "type": "Title",
+                      "value": "Workspace Overview",
+                      "size": "sm"
+                    }
+                  ]
+                },
+                {
+                  "type": "Row",
+                  "gap": 4,
+                  "align": "stretch",
+                  "children": [
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Dashboard Tabs"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "2",
+                          "weight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Widgets"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "8",
+                          "weight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Project"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "Default",
+                          "weight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Status"
+                        },
+                        {
+                          "type": "Badge",
+                          "label": "Getting Started",
+                          "color": "success"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "gridPosition": {
+            "x": 0,
+            "y": 0,
+            "w": 6,
+            "h": 2
+          },
+          "chatContext": [],
+          "createdAt": "2026-03-08T11:39:11.876Z",
+          "updatedAt": "2026-03-08T11:39:11.876Z"
+        }
+      ]
+    },
+    {
+      "id": "1772969950218-j2jc83o",
+      "name": "Page 2",
+      "order": 1,
+      "widgets": []
+    },
+    {
+      "id": "1772983955174-8ghwwem",
+      "name": "Onboarding",
+      "order": 2,
+      "widgets": [
+        {
+          "id": "widget-1772983955174-48jcy",
+          "type": "welcome",
+          "config": {
+            "prompt": "Welcome card",
+            "chatKitWidget": {
+              "type": "Card",
+              "children": [
+                {
+                  "type": "Row",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "Icon",
+                      "name": "sparkle"
+                    },
+                    {
+                      "type": "Title",
+                      "value": "Welcome, Anonymous!",
+                      "size": "md"
+                    }
+                  ]
+                },
+                {
+                  "type": "Divider"
+                },
+                {
+                  "type": "Text",
+                  "value": "You're set up as **user** on this workspace. This onboarding page will guide you through the key features and help you get productive quickly.",
+                  "size": "sm"
+                },
+                {
+                  "type": "Row",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "Badge",
+                      "label": "Onboarding",
+                      "color": "discovery"
+                    },
+                    {
+                      "type": "Badge",
+                      "label": "user",
+                      "color": "info"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "gridPosition": {
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 2
+          },
+          "chatContext": [],
+          "createdAt": "2026-03-08T15:32:35.174Z",
+          "updatedAt": "2026-03-08T15:32:35.174Z"
+        },
+        {
+          "id": "widget-1772983955174-obovr",
+          "type": "metrics",
+          "config": {
+            "prompt": "Workspace overview",
+            "chatKitWidget": {
+              "type": "Card",
+              "children": [
+                {
+                  "type": "Row",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "Icon",
+                      "name": "chart"
+                    },
+                    {
+                      "type": "Title",
+                      "value": "Workspace Overview",
+                      "size": "sm"
+                    }
+                  ]
+                },
+                {
+                  "type": "Row",
+                  "gap": 4,
+                  "align": "stretch",
+                  "children": [
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Dashboard Tabs"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "2",
+                          "weight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Widgets"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "1",
+                          "weight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Project"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "Default",
+                          "weight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "gap": 0,
+                      "children": [
+                        {
+                          "type": "Caption",
+                          "value": "Status"
+                        },
+                        {
+                          "type": "Badge",
+                          "label": "Getting Started",
+                          "color": "success"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "gridPosition": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 2
+          },
+          "chatContext": [],
+          "createdAt": "2026-03-08T15:32:35.174Z",
+          "updatedAt": "2026-03-08T15:32:35.174Z"
+        },
+        {
+          "id": "widget-1772983955174-etfkb",
+          "type": "form",
+          "config": {
+            "prompt": "Getting started preferences",
+            "chatKitWidget": {
+              "type": "Card",
+              "children": [
+                {
+                  "type": "Row",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "Icon",
+                      "name": "settings"
+                    },
+                    {
+                      "type": "Title",
+                      "value": "Set Up Your Preferences",
+                      "size": "sm"
+                    }
+                  ]
+                },
+                {
+                  "type": "Text",
+                  "value": "Customize your workspace to match your workflow.",
+                  "size": "xs",
+                  "color": "secondary"
+                },
+                {
+                  "type": "Form",
+                  "action": "set-preferences",
+                  "children": [
+                    {
+                      "type": "Input",
+                      "name": "project_name",
+                      "label": "Project Name",
+                      "placeholder": "e.g. Genomics Research"
+                    },
+                    {
+                      "type": "Select",
+                      "name": "role",
+                      "label": "Your Role",
+                      "options": [
+                        {
+                          "label": "Researcher",
+                          "value": "researcher"
+                        },
+                        {
+                          "label": "Data Engineer",
+                          "value": "data-engineer"
+                        },
+                        {
+                          "label": "Project Manager",
+                          "value": "pm"
+                        },
+                        {
+                          "label": "Administrator",
+                          "value": "admin"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Select",
+                      "name": "theme",
+                      "label": "Dashboard Theme",
+                      "options": [
+                        {
+                          "label": "Data Analytics",
+                          "value": "analytics"
+                        },
+                        {
+                          "label": "Project Management",
+                          "value": "pm"
+                        },
+                        {
+                          "label": "Research Overview",
+                          "value": "research"
+                        },
+                        {
+                          "label": "Custom",
+                          "value": "custom"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Button",
+                      "label": "Save Preferences",
+                      "action": "submit",
+                      "variant": "primary"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "gridPosition": {
+            "x": 6,
+            "y": 2,
+            "w": 6,
+            "h": 2
+          },
+          "chatContext": [],
+          "createdAt": "2026-03-08T15:32:35.174Z",
+          "updatedAt": "2026-03-08T15:32:35.174Z"
+        },
+        {
+          "id": "widget-1772983955174-rcvfm",
+          "type": "list",
+          "config": {
+            "prompt": "Resources and documentation",
+            "chatKitWidget": {
+              "type": "Card",
+              "children": [
+                {
+                  "type": "Row",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "Icon",
+                      "name": "document"
+                    },
+                    {
+                      "type": "Title",
+                      "value": "Resources",
+                      "size": "sm"
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "gap": 1,
+                  "children": [
+                    {
+                      "type": "Row",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "Guide",
+                          "color": "info"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "Creating your first widget",
+                          "size": "sm"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Row",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "Guide",
+                          "color": "info"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "Using the chat agent",
+                          "size": "sm"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Row",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "Docs",
+                          "color": "secondary"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "Widget library reference",
+                          "size": "sm"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Row",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "Docs",
+                          "color": "secondary"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "Data Observatory overview",
+                          "size": "sm"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Row",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "API",
+                          "color": "warning"
+                        },
+                        {
+                          "type": "Text",
+                          "value": "Agent API documentation",
+                          "size": "sm"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "gridPosition": {
+            "x": 0,
+            "y": 4,
+            "w": 6,
+            "h": 2
+          },
+          "chatContext": [],
+          "createdAt": "2026-03-08T15:32:35.174Z",
+          "updatedAt": "2026-03-08T15:32:35.174Z"
+        },
+        {
+          "id": "widget-1772983955174-ok3h8",
+          "type": "insights",
+          "config": {
+            "prompt": "Next steps",
+            "chatKitWidget": {
+              "type": "Card",
+              "children": [
+                {
+                  "type": "Row",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "Icon",
+                      "name": "check"
+                    },
+                    {
+                      "type": "Title",
+                      "value": "Next Steps",
+                      "size": "sm"
+                    }
+                  ]
+                },
+                {
+                  "type": "Insights",
+                  "items": [
+                    {
+                      "type": "suggestion",
+                      "title": "Create your first widget",
+                      "description": "Open the Chat panel and describe any widget — a chart, a metrics card, a table.",
+                      "action": "Try it now"
+                    },
+                    {
+                      "type": "suggestion",
+                      "title": "Browse the widget library",
+                      "description": "Click 'Widget library' in the Chat panel to see pre-built templates you can drag onto your dashboard.",
+                      "action": "Open library"
+                    },
+                    {
+                      "type": "suggestion",
+                      "title": "Run the Data Observatory",
+                      "description": "Click 'Data Observatory' to auto-scan your data directory and generate a full analytics dashboard.",
+                      "action": "Launch observatory"
+                    },
+                    {
+                      "type": "info",
+                      "title": "Organize with tabs",
+                      "description": "Click '+' in the tab bar to create new pages. Drag widgets between tabs to organize your workspace."
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "gridPosition": {
+            "x": 6,
+            "y": 4,
+            "w": 6,
+            "h": 2
+          },
+          "chatContext": [],
+          "createdAt": "2026-03-08T15:32:35.174Z",
+          "updatedAt": "2026-03-08T15:32:35.174Z"
+        }
+      ]
+    }
+  ],
+  "activeTabId": "1772983955174-8ghwwem"
+}
